@@ -7,6 +7,20 @@ This repository houses the protocol’s smart contracts, documentation, and deve
 
 ---
 
+## Présentation en français
+
+Nobay est un protocole open source destiné à des places de marché décentralisées. Le dépôt regroupe des contrats intelligents, de la documentation et des outils de développement pour des annonces et échanges sans contrôle central des listings.
+
+### À quoi ça sert, et pourquoi ?
+
+Il propose une infrastructure composable que des applications peuvent utiliser pour gérer des annonces, des échanges et des règles de gouvernance. L’objectif annoncé est de réduire la dépendance à une plateforme unique ; les garanties réelles dépendent du code déployé et de sa gouvernance.
+
+### Exemple
+
+Examiner un contrat et son test, créer un environnement local de développement, puis simuler la publication ou la consultation d’une annonce avant tout déploiement public.
+
+Ne pas considérer « trustless » comme une garantie d’absence de risque : auditer les contrats, les clés d’administration et les mécanismes de règlement.
+
 ## Why Nobay?
 
 Most online marketplaces today are extractive.
